@@ -22,7 +22,7 @@ The functions are divided into specialized modules. Click on a module to see the
 * **[Sessions Module](https://github.com/Tio-Henry/Game-Jolt-API/wiki/Sessions-Module)** - Handle user sessions and online status.
 * **[Trophies Module](https://github.com/Tio-Henry/Game-Jolt-API/wiki/Trophies-Module)** - Unlock and manage game achievements.
 * **[Users Module](https://github.com/Tio-Henry/Game-Jolt-API/wiki/Users-Module)** - Authenticate users and fetch profile data.
-* **[Advanced Module](https://github.com/Tio-Henry/Game-Jolt-API/wiki/Advanced-Module)** Plugin Core
+* **[Advanced Module](https://github.com/Tio-Henry/Game-Jolt-API/wiki/Advanced-Module)** - Plugin Core
 
 ---
 
